@@ -1,0 +1,12 @@
+[project]
+name = "scholarpulse"
+version = "0.1.0"
+description = "Automated pipeline for tracking and analyzing academic papers on LLM individual simulation in social science"
+requires-python = ">=3.9"
+dependencies = [
+    "httpx>=0.24.0",
+    "openai>=1.0.0",
+    "pymupdf>=1.22.0",
+    "requests>=2.28.0",
+    "tqdm>=4.65.0",
+]

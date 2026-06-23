@@ -1,0 +1,343 @@
+[
+  {
+    "name": "Joon Sung Park",
+    "institution": "Stanford"
+  },
+  {
+    "name": "Michael Bernstein",
+    "institution": "Stanford"
+  },
+  {
+    "name": "Percy Liang",
+    "institution": "Stanford"
+  },
+  {
+    "name": "Robb Willer",
+    "institution": "Stanford"
+  },
+  {
+    "name": "Yong Li",
+    "institution": "Tsinghua FIB"
+  },
+  {
+    "name": "Chen Gao",
+    "institution": "Tsinghua FIB"
+  },
+  {
+    "name": "Fengli Xu",
+    "institution": "Tsinghua FIB"
+  },
+  {
+    "name": "Nian Li",
+    "institution": "Tsinghua FIB"
+  },
+  {
+    "name": "Xiaochong Lan",
+    "institution": "Tsinghua FIB"
+  },
+  {
+    "name": "Li Ning",
+    "institution": "Tsinghua SEM"
+  },
+  {
+    "name": "Ziyan Cui",
+    "institution": "Tsinghua SEM"
+  },
+  {
+    "name": "Huaikang Zhou",
+    "institution": "Tsinghua SEM"
+  },
+  {
+    "name": "Zhongyu Wei",
+    "institution": "Fudan"
+  },
+  {
+    "name": "Xuanjing Huang",
+    "institution": "Fudan"
+  },
+  {
+    "name": "Libo Wu",
+    "institution": "Fudan"
+  },
+  {
+    "name": "Baohua Zhou",
+    "institution": "Fudan"
+  },
+  {
+    "name": "Shiping Tang",
+    "institution": "Fudan"
+  },
+  {
+    "name": "Atreyi Kankanhalli",
+    "institution": "NUS"
+  },
+  {
+    "name": "Dandan Qiao",
+    "institution": "NUS"
+  },
+  {
+    "name": "Xu Chen",
+    "institution": "RUC",
+    "authorIds": [
+      "A5100385692",
+      "A5136909222",
+      "A5137010536"
+    ]
+  },
+  {
+    "name": "Wenbing Huang",
+    "institution": "RUC"
+  },
+  {
+    "name": "Maarten Sap",
+    "institution": "CMU"
+  },
+  {
+    "name": "Tongshuang Sherry Wu",
+    "institution": "CMU"
+  },
+  {
+    "name": "Hao Zhu",
+    "institution": "CMU"
+  },
+  {
+    "name": "Anita Woolley",
+    "institution": "CMU"
+  },
+  {
+    "name": "Motahhare Eslami",
+    "institution": "CMU"
+  },
+  {
+    "name": "Hoda Heidari",
+    "institution": "CMU"
+  },
+  {
+    "name": "Sarah Fox",
+    "institution": "CMU"
+  },
+  {
+    "name": "Tom Griffiths",
+    "institution": "Princeton"
+  },
+  {
+    "name": "Jiaxuan You",
+    "institution": "UIUC"
+  },
+  {
+    "name": "Christopher A. Bail",
+    "institution": "Duke"
+  },
+  {
+    "name": "Jacob Andreas",
+    "institution": "MIT"
+  },
+  {
+    "name": "Marzyeh Ghassemi",
+    "institution": "MIT"
+  },
+  {
+    "name": "John J. Horton",
+    "institution": "MIT"
+  },
+  {
+    "name": "Hang Jiang",
+    "institution": "MIT"
+  },
+  {
+    "name": "Xiajie Zhang",
+    "institution": "MIT"
+  },
+  {
+    "name": "Cynthia Breazeal",
+    "institution": "MIT"
+  },
+  {
+    "name": "Deb Roy",
+    "institution": "MIT"
+  },
+  {
+    "name": "Jad Kabbara",
+    "institution": "MIT"
+  },
+  {
+    "name": "Rosa I. Arriaga",
+    "institution": "Georgia Tech / Microsoft / Olin"
+  },
+  {
+    "name": "Adam Tauman Kalai",
+    "institution": "Georgia Tech / Microsoft / Olin"
+  },
+  {
+    "name": "Gati Aher",
+    "institution": "Georgia Tech / Microsoft / Olin"
+  },
+  {
+    "name": "Michael Wooldridge",
+    "institution": "Oxford"
+  },
+  {
+    "name": "David Stillwell",
+    "institution": "Cambridge"
+  },
+  {
+    "name": "Luning Sun",
+    "institution": "Cambridge"
+  },
+  {
+    "name": "Gregory Serapio-Garcia",
+    "institution": "Cambridge"
+  },
+  {
+    "name": "Malte Dewies",
+    "institution": "Cambridge"
+  },
+  {
+    "name": "Lucia A. Reisch",
+    "institution": "Cambridge"
+  },
+  {
+    "name": "Chenhao Ma",
+    "institution": "CUHK / CUHK-Shenzhen"
+  },
+  {
+    "name": "Zhongxiang Dai",
+    "institution": "CUHK / CUHK-Shenzhen"
+  },
+  {
+    "name": "Jingqi Wang",
+    "institution": "CUHK / CUHK-Shenzhen"
+  },
+  {
+    "name": "Jiaxu Zhou",
+    "institution": "CUHK / CUHK-Shenzhen"
+  },
+  {
+    "name": "Jen-tse Huang",
+    "institution": "CUHK / CUHK-Shenzhen"
+  },
+  {
+    "name": "Yike Guo",
+    "institution": "HKUST / HKUST(GZ)"
+  },
+  {
+    "name": "Yuwei Yan",
+    "institution": "HKUST / HKUST(GZ)"
+  },
+  {
+    "name": "Aylin Caliskan",
+    "institution": "University of Washington"
+  },
+  {
+    "name": "Tadayoshi Kohno",
+    "institution": "University of Washington"
+  },
+  {
+    "name": "Chirag Shah",
+    "institution": "University of Washington"
+  },
+  {
+    "name": "Natasha Jaques",
+    "institution": "University of Washington"
+  },
+  {
+    "name": "Chen Qian",
+    "institution": "SJTU"
+  },
+  {
+    "name": "Gongshen Liu",
+    "institution": "SJTU"
+  },
+  {
+    "name": "Zhuosheng Zhang",
+    "institution": "SJTU"
+  },
+  {
+    "name": "Tianjie Ju",
+    "institution": "SJTU"
+  },
+  {
+    "name": "Weijian Zhang",
+    "institution": "SJTU"
+  },
+  {
+    "name": "Song-Chun Zhu",
+    "institution": "PKU"
+  },
+  {
+    "name": "Xun Pang",
+    "institution": "PKU"
+  },
+  {
+    "name": "Yaodong Yang",
+    "institution": "PKU"
+  },
+  {
+    "name": "Stefano V. Albrecht",
+    "institution": "NTU"
+  },
+  {
+    "name": "Dacheng Tao",
+    "institution": "NTU"
+  },
+  {
+    "name": "Yiming Li",
+    "institution": "NTU"
+  },
+  {
+    "name": "Lin Qiu",
+    "institution": "NTU"
+  },
+  {
+    "name": "Ningyu Zhang",
+    "institution": "ZJU"
+  },
+  {
+    "name": "Huajun Chen",
+    "institution": "ZJU"
+  },
+  {
+    "name": "Jintian Zhang",
+    "institution": "ZJU"
+  },
+  {
+    "name": "Xin Xu",
+    "institution": "ZJU"
+  },
+  {
+    "name": "Xiachong Feng",
+    "institution": "HKU"
+  },
+  {
+    "name": "Lingpeng Kong",
+    "institution": "HKU"
+  },
+  {
+    "name": "Yaodong Yang",
+    "institution": "Peking University"
+  },
+  {
+    "name": "Deep Ganguli",
+    "institution": "Anthropic"
+  },
+  {
+    "name": "Saffron Huang",
+    "institution": "Anthropic"
+  },
+  {
+    "name": "Yejin Choi",
+    "institution": "Stanford University"
+  },
+  {
+    "name": "Xing Xie",
+    "institution": "Microsoft Research Asia"
+  },
+  {
+    "name": "Maximilian Nickel",
+    "institution": "FAIR"
+  },
+  {
+    "name": "Tatsunori Hashimoto",
+    "institution": "Stanford"
+  }
+]
